@@ -1,5 +1,3 @@
-## DSL
-
 ```ruby
 use(middleware, &block)
 ```
